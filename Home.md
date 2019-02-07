@@ -5,7 +5,7 @@ The study program includes:
   * IS-104 Interface
   * IS-111 Communication and co-creation
 * Semester #2
-* * IS-105
-* * IS-110
-* * ORG
-* * ??
+  * IS-105
+  * IS-110
+  * ORG
+  * ??
